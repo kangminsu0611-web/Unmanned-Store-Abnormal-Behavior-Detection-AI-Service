@@ -1,0 +1,50 @@
+# Flask 웹 프레임워크
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# MongoDB
+pymongo>=4.5.0
+
+# 비밀번호 암호화
+bcrypt>=4.0.0
+
+# 데이터 시각화 (GUI 백엔드 비활성화)
+matplotlib>=3.7.0
+
+# YOLOv8 객체 감지
+ultralytics>=8.0.0
+
+# 백그라운드 작업 스케줄링
+APScheduler>=3.10.0
+
+# 영상 처리
+opencv-python>=4.8.0
+
+# 이미지 처리
+Pillow>=10.0.0
+
+# 수치 연산
+numpy>=1.24.0
+
+# 행동 인식 (MMAction2)
+mmaction2>=1.0.0
+mmengine>=0.8.0
+mmcv>=2.0.0
+
+# 오디오 재생
+pygame>=2.5.0
+
+# HTTP 요청 (카카오톡 API)
+requests>=2.31.0
+
+# Progress bar (MMAction2 의존성)
+rich>=13.0.0
+
+# PyTorch (MMAction2 및 YOLOv8 의존성)
+# CUDA 버전에 맞게 설치 필요
+# CPU 버전: pip install torch torchvision torchaudio
+# CUDA 11.8: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# CUDA 12.1: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
